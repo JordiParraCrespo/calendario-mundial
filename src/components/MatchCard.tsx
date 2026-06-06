@@ -12,7 +12,7 @@ type Props = {
 export default function MatchCard({ match, index, isNext = false }: Props) {
   return (
     <article
-      className={`glass relative overflow-hidden rounded-3xl p-5 sm:p-6 animate-fade-up ${
+      className={`glass relative rounded-3xl p-5 sm:p-6 animate-fade-up ${
         isNext ? "ring-2 ring-oro/70" : ""
       }`}
       style={{ animationDelay: `${index * 80}ms` }}

@@ -27,13 +27,13 @@ function getTimeLeft(target: number): TimeLeft {
 
 function Unit({ value, label }: { value: number; label: string }) {
   return (
-    <div className="flex flex-col items-center">
-      <div className="glass rounded-2xl w-16 h-20 sm:w-24 sm:h-28 flex items-center justify-center shadow-lg">
-        <span className="text-3xl sm:text-5xl font-black tabular-nums text-white">
+    <div className="flex min-w-0 flex-col items-center">
+      <div className="glass flex h-16 w-[52px] items-center justify-center rounded-2xl shadow-lg sm:h-28 sm:w-24">
+        <span className="text-2xl font-black tabular-nums text-white sm:text-5xl">
           {String(value).padStart(2, "0")}
         </span>
       </div>
-      <span className="mt-2 text-[10px] sm:text-xs uppercase tracking-[0.2em] text-white/60">
+      <span className="mt-2 text-[9px] uppercase tracking-[0.15em] text-white/60 sm:text-xs sm:tracking-[0.2em]">
         {label}
       </span>
     </div>
@@ -52,9 +52,7 @@ export default function Countdown({ targetISO }: { targetISO: string }) {
 
   // Evita el desajuste de hidratación: nada hasta que monta en cliente.
   if (!time) {
-    return (
-      <div className="flex items-end justify-center gap-3 sm:gap-5 h-[112px]" aria-hidden />
-    );
+    return <div className="h-[92px] sm:h-[140px]" aria-hidden />;
   }
 
   if (time.finished) {
@@ -69,16 +67,16 @@ export default function Countdown({ targetISO }: { targetISO: string }) {
 
   return (
     <div
-      className="flex items-end justify-center gap-3 sm:gap-5"
+      className="flex items-start justify-center gap-1.5 sm:gap-4"
       role="timer"
       aria-label="Cuenta atrás para el próximo partido"
     >
       <Unit value={time.days} label="Días" />
-      <span className="pb-8 text-3xl font-black text-oro">:</span>
+      <span className="pt-3 text-xl font-black text-oro sm:pt-7 sm:text-3xl">:</span>
       <Unit value={time.hours} label="Horas" />
-      <span className="pb-8 text-3xl font-black text-oro">:</span>
+      <span className="pt-3 text-xl font-black text-oro sm:pt-7 sm:text-3xl">:</span>
       <Unit value={time.minutes} label="Min" />
-      <span className="pb-8 text-3xl font-black text-oro">:</span>
+      <span className="pt-3 text-xl font-black text-oro sm:pt-7 sm:text-3xl">:</span>
       <Unit value={time.seconds} label="Seg" />
     </div>
   );

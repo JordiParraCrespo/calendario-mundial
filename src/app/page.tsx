@@ -1,5 +1,4 @@
 import CalendarView from "@/components/CalendarView";
-import DownloadAllButton from "@/components/DownloadAllButton";
 import GroupTable from "@/components/GroupTable";
 import Hero from "@/components/Hero";
 import MatchCard from "@/components/MatchCard";
@@ -17,16 +16,11 @@ export default function Home() {
         id="partidos"
         className="mx-auto max-w-6xl px-4 py-12 sm:py-16"
       >
-        <div className="mb-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-          <div>
-            <h2 className="text-2xl font-black sm:text-3xl">
-              Partidos de España
-            </h2>
-            <p className="mt-1 text-white/60">
-              Fase de grupos · {MATCHES.length} encuentros · horas peninsulares
-            </p>
-          </div>
-          <DownloadAllButton matches={MATCHES} />
+        <div className="mb-8">
+          <h2 className="text-2xl font-black sm:text-3xl">Partidos de España</h2>
+          <p className="mt-1 text-white/60">
+            Fase de grupos · {MATCHES.length} encuentros · horas peninsulares
+          </p>
         </div>
 
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
