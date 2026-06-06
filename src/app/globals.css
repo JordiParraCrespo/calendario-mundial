@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-navy-dark text-white antialiased;
+  background-image:
+    radial-gradient(60% 50% at 50% 0%, rgba(200, 16, 46, 0.22) 0%, rgba(10, 26, 63, 0) 70%),
+    radial-gradient(40% 40% at 90% 10%, rgba(244, 196, 48, 0.10) 0%, rgba(10, 26, 63, 0) 70%);
+  background-attachment: fixed;
+}
+
+/* Tarjeta con efecto cristal */
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
+
+/* Scrollbar sutil */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 16, 46, 0.5);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 16, 46, 0.8);
+}

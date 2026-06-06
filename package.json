@@ -1,0 +1,26 @@
+{
+  "name": "calendario-mundial",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calendario de la Selección Española para el Mundial 2026: próximo partido, cuenta atrás, vista de calendario y añadir al calendario.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.10",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "autoprefixer": "10.4.19",
+    "postcss": "8.5.10",
+    "tailwindcss": "3.4.6",
+    "typescript": "5.5.3"
+  }
+}
